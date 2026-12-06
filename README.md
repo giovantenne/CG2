@@ -64,8 +64,6 @@ The easiest way to flash firmware. Build your own CGv2 using the following firmw
 - Run `cd CG2 && pio run -t upload`
 
 ## Donations/Project contributions
-If you would like to contribute and help dev team with this project you can send a donation to the following LN address ⚡`cg@pos.btcpayserver.it`⚡ or on-chain `bc1qdxyt2df70xh6cnysenr32pt0z0pyuelschsctv`
-
-If you want to order a fully assembled multipurpose V2 or V3 devices you can contribute to my job at https://www.cryptogadgets.net
+If you would like to contribute and help dev team with this project you can send a donation to the following `bc1qztcnu5yshldaethwyer3vcrr0m72hfx9v0mm9e`
 
 Enjoy!
